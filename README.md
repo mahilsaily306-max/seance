@@ -168,3 +168,6 @@ tell the story of the séance.
 ## License
 
 MIT
+
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
